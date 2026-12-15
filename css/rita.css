@@ -474,3 +474,5 @@ html:not(.pill-ok) .kit-demo-pill,html.pop-abierto .kit-demo-pill{opacity:0!impo
 .pill-panel__dot{width:8px;height:8px;border-radius:50%;background:#3f8a4a;box-shadow:0 0 0 4px rgba(63,138,74,.2)}
 @media (hover:hover){.pill-panel:hover{translate:0 -2px}}
 @media (max-width:640px){.joinus{padding-bottom:clamp(70px,9vw,120px)}}
+.indice a.on b{box-shadow:0 0 0 1.5px var(--luz),0 0 0 3px var(--espresso)}
+.visor,.visor *{touch-action:pan-y}

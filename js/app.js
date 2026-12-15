@@ -289,7 +289,7 @@ function pintarBC() {
   $('#bcTablero').innerHTML = PASOS.map(p => {
     const v = bc.sel[p.id]; const nombre = v ? (opcionesBC(p.id).find(o => o[0] === v) || [])[1] : '';
     const foto = v ? (FOTO_BC[p.id + ':' + v] || FOTO_BC_CAT[p.id]) : null;
-    return `<div class="slot ${v ? 'lleno' : ''} ${foto ? 'con-foto' : ''}" data-slot="${p.id}">${foto ? `<img class="slot__img" src="${F(foto, 's')}" alt="" width="560" height="700" loading="lazy">` : ''}
+    return `<div class="slot ${v ? 'lleno' : ''} ${foto ? 'con-foto' : ''}" data-slot="${p.id}">${foto ? `<img class="slot__img" src="${F(foto, 's')}" alt="${esc(p.k + ': ' + nombre)}" width="560" height="700" loading="lazy">` : ''}
       <svg class="slot__ico" viewBox="0 0 48 48" aria-hidden="true">${ICO[p.id]}</svg>
       <span class="slot__k">${p.k}</span><span class="slot__v">${v ? esc(nombre) : '—'}</span></div>`;
   }).join('');
