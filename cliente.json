@@ -497,7 +497,7 @@
  "reservas": {
   "capacidad": 30,
   "maxPersonas": 8,
-  "anticipacionMin": 60,
+  "anticipacionMin": 30,
   "diasAdelante": 21,
   "servicios": [
    {
@@ -2332,6 +2332,7 @@
   "enviarPedido": "Pedir para retirar",
   "seguir": "Seguir mirando",
   "sedeRetiro": "¿En qué RITA lo retirás?",
-  "servicio": "Tienda"
+  "servicio": "Tienda",
+  "cerrado": "Sin reservas"
  }
 }

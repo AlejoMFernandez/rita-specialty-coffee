@@ -267,7 +267,8 @@ const ICO = {
   cafe: '<path d="M10 18h24v8a12 12 0 0 1-24 0v-8Z"/><path d="M34 21h3a5 5 0 0 1 0 10h-4"/><path d="M8 42h30"/>',
   dulce: '<circle cx="24" cy="24" r="14"/><path d="M14 24h20M24 14v20"/>',
 };
-const FOTO_BC = { 'plato:pastron': '116', 'plato:azul': '017', 'cafe:caliente': '145', 'dulce:carrot': '202' };
+const FOTO_BC = { 'plato:pastron': '116', 'plato:azul': '017', 'cafe:caliente': '145', 'cafe:frio': '125', 'dulce:carrot': '202' };
+const FOTO_BC_CAT = { plato: '029', bebida: '252', cafe: '145', dulce: '261' };
 const PASOS = [
   { id: 'plato', k: 'Plato', preg: 'Elegí tu plato' },
   { id: 'bebida', k: 'Bebida', preg: '¿Qué tomás?' },
@@ -287,7 +288,7 @@ function pintarBC() {
   $$('.bc__paso').forEach(b => b.addEventListener('click', () => { bc.paso = +b.dataset.i; pintarBC(); }));
   $('#bcTablero').innerHTML = PASOS.map(p => {
     const v = bc.sel[p.id]; const nombre = v ? (opcionesBC(p.id).find(o => o[0] === v) || [])[1] : '';
-    const foto = v ? FOTO_BC[p.id + ':' + v] : null;
+    const foto = v ? (FOTO_BC[p.id + ':' + v] || FOTO_BC_CAT[p.id]) : null;
     return `<div class="slot ${v ? 'lleno' : ''} ${foto ? 'con-foto' : ''}" data-slot="${p.id}">${foto ? `<img class="slot__img" src="${F(foto, 's')}" alt="" width="560" height="700" loading="lazy">` : ''}
       <svg class="slot__ico" viewBox="0 0 48 48" aria-hidden="true">${ICO[p.id]}</svg>
       <span class="slot__k">${p.k}</span><span class="slot__v">${v ? esc(nombre) : '—'}</span></div>`;
@@ -355,7 +356,7 @@ function abiertoAhora() {
 function tiendas() {
   const ab = abiertoAhora();
   $('#puntoHoy').classList.toggle('abierto', ab);
-  $('#estadoHoy').textContent = ab ? 'Abiertas ahora · todos los días de 8:00 a 20:30 hs' : 'Cerradas ahora · abren a las 8:00 hs (todos los días hasta las 20:30 hs)';
+  $('#estadoHoy').innerHTML = ab ? 'Abiertas ahora · todos los días <span class="nw">de 8:00 a 20:30 hs</span>' : 'Cerradas ahora · <span class="nw">abren a las 8:00 hs</span> <span class="nw">(todos los días hasta las 20:30 hs)</span>';
   $('#listaTiendas').innerHTML = TIENDAS.map((t, i) => `<li><button class="tienda ${i ? '' : 'on'}" type="button" data-t="${t.id}"><b>${t.n}</b><span>${t.d} · ${t.b}</span><i>${ab ? 'abierta' : 'cerrada'}</i></button></li>`).join('');
   $$('.tienda').forEach(b => b.addEventListener('click', () => {
     const t = TIENDAS.find(x => x.id === b.dataset.t);
@@ -405,7 +406,7 @@ const arrancarKit = () => import('../kit/kit.js?v=1').then(({ initKit }) => init
   carta: { template: plantilla, itemClass: 'it', etiquetas: ETQ },
   imagenes: { lqip: 'img/lqip.json', selector: 'img:not(.cara img):not(.visor__img)' },
   carrito: { label: 'Tu RITA', icono: '<svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>' },
-  badge: true,
+  badge: false,
 }).then(async k => {
   kit = k;
   productos = await kit.store.getProductos();

@@ -439,3 +439,38 @@ html.en-hero .kit-demo-pill,html.en-wow .kit-demo-pill{opacity:0!important;point
 .reservar-fijo{background:var(--nogal);color:var(--luz);box-shadow:0 0 0 1px rgba(251,246,236,.25),0 8px 18px -12px rgba(36,26,20,.6)}
 @media (max-width:899px){.ficha__llena{gap:2px}}
 @media (max-width:399px){.fichab{padding:5px 10px;gap:8px;font-size:14px;line-height:1.12}.fichab::before{width:12px;height:12px}}
+
+html:not(.pill-ok) .kit-demo-pill,html.pop-abierto .kit-demo-pill{opacity:0!important;pointer-events:none!important;translate:0 12px}
+.kit-demo-pill{transition:opacity .35s,translate .35s}
+.bc__paso.on.ok{background:var(--luz);color:var(--espresso);border-color:var(--luz)}
+@media (max-width:640px){.joinus{padding-bottom:calc(150px + env(safe-area-inset-bottom))}}
+.ficha__llena{grid-template-columns:minmax(0,1fr)}
+@media (max-width:379px){
+  .ficha{padding:7px 9px}
+  .ficha__llena{gap:2px}
+  .ficha__pais{font-size:10px}
+  .ficha__nom{font-size:17px}
+  .ficha__notas{height:19px;gap:3px;margin-top:1px}
+  .ficha__notas li{font-size:10px;padding:4px 6px}
+  .ficha__datos div{min-height:19px;padding-top:1px}
+  .ficha__datos dt{font-size:10px}.ficha__datos dd{font-size:11px}
+  .ficha__datos select{max-width:120px;transform:scale(.72)}
+  .ficha__precio{font-size:15px}.ficha__precio small{font-size:9.5px;margin-bottom:2px}
+  .ficha__pie .btn--chico{padding:9px 12px;min-height:40px;font-size:11px;letter-spacing:.1em}
+}
+.ficha__datos{grid-template-columns:minmax(0,1fr);min-width:0}.ficha__datos div{min-width:0}.ficha__datos dd span{white-space:nowrap}
+.ficha__datos dd:has(select){overflow:visible}.ficha__datos select{max-width:100%!important}
+.kit-seg--serv{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+@media (min-width:700px){.kit-seg--serv{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.kit-seg--serv span{white-space:nowrap;font-size:.86rem}
+.nw{white-space:nowrap}
+@media (min-width:900px){.tienda{min-height:50px;padding:7px 12px}.tienda b{font-size:18px}.tienda span{font-size:13.5px}}
+@media (max-width:640px){.toast{top:calc(72px + env(safe-area-inset-top))}html.en-wow .kit-fab{opacity:0;pointer-events:none;translate:0 12px}}
+.kit-fab{transition:opacity .3s,translate .3s}
+@media (max-width:640px){.bc{gap:14px}.bc__tablero{gap:6px;padding:7px}.bc__tablero .slot{aspect-ratio:5/4;padding:9px}}
+
+.joinus{display:grid;justify-items:center;gap:22px}
+.pill-panel{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:10px 18px;border-radius:999px;background:var(--luz);color:var(--espresso);font:500 14px/1.2 var(--f-txt);text-decoration:none;box-shadow:0 10px 22px -14px rgba(0,0,0,.6);transition:translate .3s var(--ease)}
+.pill-panel__dot{width:8px;height:8px;border-radius:50%;background:#3f8a4a;box-shadow:0 0 0 4px rgba(63,138,74,.2)}
+@media (hover:hover){.pill-panel:hover{translate:0 -2px}}
+@media (max-width:640px){.joinus{padding-bottom:clamp(70px,9vw,120px)}}
