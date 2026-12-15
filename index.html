@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RITA® Specialty Coffee · Carta, pedidos y reservas</title>
+<meta name="description" content="RITA® Specialty Coffee: café de especialidad, brunch y pastelería propia en 8 tiendas de Buenos Aires. Pedí para retirar, reservá tu mesa y llevate tu café de origen.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RITA® Specialty Coffee">
+<meta property="og:title" content="RITA® Specialty Coffee · Carta, pedidos y reservas">
+<meta property="og:description" content="8 tiendas en Buenos Aires. Pedí para retirar, reservá tu mesa y llevate tu café de origen.">
+<meta property="og:url" content="https://rita-specialty-coffee.vercel.app/">
+<meta property="og:image" content="https://rita-specialty-coffee.vercel.app/img/og.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="La pared de listones de RITA con el cartel y la frase Se vuelve">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://rita-specialty-coffee.vercel.app/img/og.jpg?v=1">
+<meta name="theme-color" content="#EFE8DC">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<script>
+  (function(){var d=document.documentElement;d.classList.add('js');
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('con-intro');})();
+</script>
+<link rel="preload" href="fonts/outfit-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/f/001-s.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="css/fuentes.css?v=1">
+<link rel="stylesheet" href="kit/kit.css?v=1">
+<link rel="stylesheet" href="css/rita.css?v=1">
+</head>
+<body>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__listones" id="introListones"></div>
+  <div class="intro__caja"><div class="caja-luz caja-luz--intro"><span class="wm"></span></div></div>
+</div>
+
+<header class="top" id="top">
+  <a class="top__logo" href="#inicio" aria-label="RITA® Specialty Coffee, inicio"><span class="caja-luz caja-luz--mini"><span class="wm"></span></span></a>
+  <button class="top__menu" type="button" id="btnMenu" aria-expanded="false" aria-controls="menu"><span class="top__menu-ico" aria-hidden="true"></span><em>Menú</em></button>
+</header>
+
+<nav class="indice" aria-label="Secciones">
+  <a href="#tu-rita"><b>01</b><span>Mesa o pedido</span></a>
+  <a href="#tolva"><b>02</b><span>En tolva</span></a>
+  <a href="#carta"><b>03</b><span>La carta</span></a>
+  <a href="#brunch"><b>04</b><span>Brunch Club</span></a>
+  <a href="#se-vuelve"><b>05</b><span>Se vuelve</span></a>
+  <a href="#tiendas"><b>06</b><span>Las 8 tiendas</span></a>
+</nav>
+
+<div class="menu" id="menu" hidden>
+  <div class="menu__listones" aria-hidden="true"></div>
+  <div class="menu__in">
+    <a href="#tu-rita" data-cierra><i>01</i>Reservá o pedí</a>
+    <a href="#tolva" data-cierra><i>02</i>En tolva</a>
+    <a href="#carta" data-cierra><i>03</i>La carta</a>
+    <a href="#brunch" data-cierra><i>04</i>Brunch Club</a>
+    <a href="#se-vuelve" data-cierra><i>05</i>Se vuelve</a>
+    <a href="#tiendas" data-cierra><i>06</i>Las 8 tiendas</a>
+    <p class="menu__pie">Todos los días de 8:00 a 20:30 hs · <a href="https://www.instagram.com/ritaspecialtycoffee/" target="_blank" rel="noopener">@ritaspecialtycoffee</a></p>
+  </div>
+  <button class="menu__x" type="button" id="btnMenuX" aria-label="Cerrar menú"><span aria-hidden="true">×</span></button>
+</div>
+
+<main>
+  <!-- 00 · HERO: la pared de listones -->
+  <section class="hero" id="inicio" aria-label="RITA, se vuelve">
+    <div class="pared" id="pared">
+      <div class="pared__d" aria-hidden="true">
+        <div class="liston" data-set="0"></div>
+        <div class="liston" data-set="1"></div>
+        <div class="liston liston--madera"><div class="caja-luz caja-luz--pared" id="cajaPared"><span class="wm"></span></div></div>
+        <div class="liston" data-set="2"></div>
+        <div class="liston" data-set="3"></div>
+      </div>
+      <div class="pared__m" id="paredM" aria-hidden="true"></div>
+      <div class="caja-luz caja-luz--celu" id="cajaCelu" aria-hidden="true"><span class="wm"></span></div>
+    </div>
+    <div class="hero__txt">
+      <h1 class="h1"><span class="ln"><span>Hay lugares a los que no se va.</span></span> <span class="ln"><span><em>Se vuelve.</em></span></span></h1>
+      <p class="hero__sub rv">Specialty coffee, brunch y pastelería propia · <b>8 tiendas</b> en Buenos Aires · todos los días de 8:00 a 20:30 hs</p>
+      <div class="hero__cta rv">
+        <a class="btn" href="#carta"><span>Ver la carta</span></a>
+        <button class="link" type="button" data-kit-open="reservas">Reservar mesa <i aria-hidden="true">→</i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 · Tu mesa o tu pedido -->
+  <section class="turita" id="tu-rita" aria-labelledby="turitaT">
+    <div class="turita__listones" aria-hidden="true"></div>
+    <header class="sec-head sec-head--claro">
+      <p class="eyebrow rv">Antes de venir</p>
+      <h2 class="h2" id="turitaT"><span class="ln"><span>¿Venís a quedarte</span></span> <span class="ln"><span><em>o te lo llevás?</em></span></span></h2>
+    </header>
+    <div class="cajas">
+      <button class="caja-grande rv" type="button" data-kit-open="reservas">
+        <span class="caja-grande__ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 20h32M12 20v20M36 20v20M6 14h36" /><circle cx="24" cy="9" r="3"/></svg></span>
+        <span class="caja-grande__t">Reservá tu mesa</span>
+        <span class="caja-grande__d">De lunes a jueves, en la tienda que elijas.</span>
+        <span class="caja-grande__cta">Elegir día y hora <i aria-hidden="true">→</i></span>
+      </button>
+      <a class="caja-grande rv" href="#carta" style="--d:1">
+        <span class="caja-grande__ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M12 16h24l-2.5 26h-19L12 16Z"/><path d="M18 16v-3a6 6 0 0 1 12 0v3"/></svg></span>
+        <span class="caja-grande__t">Pedí para retirar</span>
+        <span class="caja-grande__d">Lo pagás online o al retirar, en cualquiera de las 8.</span>
+        <span class="caja-grande__cta">Armar mi pedido <i aria-hidden="true">→</i></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 02 · WOW: En tolva -->
+  <section class="tolva-sec" id="tolva" aria-labelledby="tolvaTit">
+    <header class="sec-head">
+      <p class="eyebrow rv">Café para llevar · 6 orígenes</p>
+      <h2 class="h2" id="tolvaTit"><span class="ln"><span>¿Qué ponemos</span></span> <span class="ln"><span><em>en tolva?</em></span></span></h2>
+      <p class="sec-sub rv">Arrastrá una bolsa al molino (o tocala) y mirá qué tiene adentro.</p>
+    </header>
+    <div class="molino-esc rv" id="molinoEsc">
+      <div class="bolsas bolsas--izq" id="bolsasIzq"></div>
+      <div class="molino" id="molino">
+        <svg class="molino__svg" viewBox="0 0 420 620" aria-hidden="true">
+          <defs><clipPath id="clipTolva"><path d="M70 40 H350 L262 250 H158 Z"/></clipPath></defs>
+          <path class="tolva-vidrio" d="M70 40 H350 L262 250 H158 Z"/>
+          <g clip-path="url(#clipTolva)"><rect id="tolvaFill" class="tolva-fill" x="60" y="250" width="300" height="0"/><g id="tolvaGranos"></g></g>
+          <path class="tolva-borde" d="M70 40 H350 L262 250 H158 Z"/>
+          <path class="tolva-brillo" d="M96 58 L162 214"/>
+          <rect class="tolva-tapa" x="58" y="26" width="304" height="18" rx="4"/>
+          <rect class="molino-cuello" x="170" y="250" width="80" height="26"/>
+          <rect class="molino-cuerpo" x="40" y="276" width="340" height="300" rx="10"/>
+          <rect class="molino-pie" x="110" y="576" width="200" height="22" rx="4"/>
+          <path class="molino-boca" d="M195 598 h30 l-6 16 h-18 z"/>
+        </svg>
+        <div class="ficha" id="ficha" aria-live="polite">
+          <div class="ficha__vacia" id="fichaVacia">
+            <span class="wm wm--ficha"></span>
+            <p>Elegí un origen</p>
+            <small>arrastrá una bolsa a la tolva</small>
+          </div>
+          <div class="ficha__llena" id="fichaLlena" hidden>
+            <p class="ficha__pais" id="fPais">Colombia</p>
+            <h3 class="ficha__nom" id="fNom">Pitalito, Huila</h3>
+            <ul class="ficha__notas" id="fNotas"></ul>
+            <dl class="ficha__datos">
+              <div><dt>Altura</dt><dd><span id="fAlt"></span> · <span id="fProc"></span></dd></div>
+              <div class="solo-d"><dt>Varietal</dt><dd id="fVar"></dd></div>
+              <div class="solo-celu-no"><dt>Ideal para</dt><dd id="fIdeal"></dd></div>
+              <div><dt><label for="fMol">Molienda</label></dt><dd><select id="fMol"><option value="grano">En grano</option><option value="espresso">Para espresso</option><option value="filtro">Para filtro</option><option value="moka">Para moka</option></select></dd></div>
+            </dl>
+            <div class="ficha__pie">
+              <p class="ficha__precio"><small>bolsa de 250 g</small> <b id="fPrecio">$45.500</b></p>
+              <button class="btn btn--chico" type="button" id="fSumar"><span>Sumar</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bolsas bolsas--der" id="bolsasDer"></div>
+    </div>
+    <div class="bolsas bolsas--celu" id="bolsasCelu"></div>
+    <p class="tolva-nota rv">Tostados por Fuego Tostadores · los retirás en cualquier tienda</p>
+  </section>
+
+  <!-- 03 · La carta: lo que más sale -->
+  <section class="carta-sec" id="carta" aria-labelledby="cartaT">
+    <header class="sec-head">
+      <p class="eyebrow rv">La carta</p>
+      <h2 class="h2" id="cartaT"><span class="ln"><span>Para cada momento</span></span> <span class="ln"><span><em>del día.</em></span></span></h2>
+    </header>
+    <div class="momentos rv" role="tablist" aria-label="Momentos de la carta" id="momentos"></div>
+    <div class="vidriera" id="vidriera"></div>
+    <div class="carta-pie rv">
+      <a class="btn btn--claro" href="carta/"><span>Ver la carta completa</span></a>
+      <p>Todo se puede pedir con pan sin TACC · leches vegetales: almendras u Oatly</p>
+    </div>
+  </section>
+
+  <!-- 04 · Armá tu Brunch Club -->
+  <section class="brunch" id="brunch" aria-labelledby="brunchT">
+    <header class="sec-head sec-head--claro">
+      <p class="eyebrow rv">Todos los días · $38.500</p>
+      <h2 class="h2" id="brunchT"><span class="ln"><span>Armá tu</span></span> <span class="ln"><span><em>Brunch Club.</em></span></span></h2>
+      <p class="sec-sub rv">Un plato, una bebida, tu café y algo dulce. Cuatro pasos y está.</p>
+    </header>
+    <div class="bc rv" id="bc">
+      <ol class="bc__pasos" id="bcPasos"></ol>
+      <div class="bc__esc">
+        <div class="bc__tablero" id="bcTablero" aria-live="polite"></div>
+        <div class="bc__panel">
+          <p class="bc__preg" id="bcPreg">Elegí tu plato</p>
+          <div class="bc__fichas" id="bcFichas"></div>
+          <div class="bc__pie">
+            <p class="bc__total"><small>Brunch Club</small> <b>$38.500</b></p>
+            <button class="btn btn--luz" type="button" id="bcSumar" disabled><span>Sumar mi Brunch Club</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · Se vuelve -->
+  <section class="vuelve" id="se-vuelve" aria-labelledby="vuelveT">
+    <header class="sec-head">
+      <p class="eyebrow rv">Mesas compartidas, sin apuro</p>
+      <h2 class="h2" id="vuelveT"><span class="ln"><span>Por eso</span></span> <span class="ln"><span><em>se vuelve.</em></span></span></h2>
+    </header>
+    <div class="persiana rv" id="persiana"></div>
+    <ul class="premios rv">
+      <li><b>South America’s 100 Best Coffee Shops</b><span>entre las mejores cafeterías de Sudamérica</span></li>
+      <li><b>Premios Cucinare 2025</b><span>ganador</span></li>
+      <li><b>4,8 en Google</b><span>más de 55.000 reseñas en las 8 tiendas</span></li>
+    </ul>
+  </section>
+
+  <!-- 06 · Las 8 tiendas -->
+  <section class="tiendas-sec" id="tiendas" aria-labelledby="tiendasT">
+    <header class="sec-head">
+      <p class="eyebrow rv">Núñez · Belgrano · Palermo · Colegiales</p>
+      <h2 class="h2" id="tiendasT"><span class="ln"><span>Hay un RITA</span></span> <span class="ln"><span><em>cerca tuyo.</em></span></span></h2>
+    </header>
+    <div class="tiendas-grid">
+      <div class="tiendas-lista rv">
+        <p class="tiendas-hora"><span class="punto" id="puntoHoy"></span> <span id="estadoHoy">Todos los días de 8:00 a 20:30 hs</span></p>
+        <ul id="listaTiendas"></ul>
+      </div>
+      <div class="mapa rv" id="mapa" data-kit-mapa data-lat="-34.5901672" data-lng="-58.4282715" data-zoom="15"
+           data-nombre="RITA® Armenia" data-direccion="Armenia 1595, Palermo Soho" data-globo-alto="62" data-filtro="sepia(.22) saturate(.75) contrast(.98)">
+        <template data-kit-mapa-pin><span class="pin-rita"><span class="pin-rita__caja"><span class="wm"></span></span><span class="pin-rita__palo"></span></span></template>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 · Join us -->
+  <section class="joinus" aria-labelledby="joinT">
+    <div class="joinus__in rv">
+      <h2 class="joinus__t" id="joinT">Join us. <em>Trabajá en RITA.</em></h2>
+      <p>Baristas, cocina, salón y pastelería. Sumate al equipo de alguna de las 8 tiendas.</p>
+      <button class="btn btn--luz" type="button" id="btnJoin"><span>Dejar mis datos</span></button>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="pie__in">
+    <div class="pie__marca"><span class="caja-luz caja-luz--pie"><span class="wm"></span></span><p>Specialty coffee, brunch y pastelería propia.<br>Todos los días de 8:00 a 20:30 hs.</p></div>
+    <ul class="pie__tiendas" id="pieTiendas"></ul>
+    <div class="pie__links">
+      <a href="carta/">Carta completa</a>
+      <button type="button" class="pie__btn" data-kit-open="reservas">Reservar mesa</button>
+      <a href="https://www.instagram.com/ritaspecialtycoffee/" target="_blank" rel="noopener">Instagram</a>
+      <a href="admin/" target="_blank" rel="noopener">Panel del dueño</a>
+    </div>
+  </div>
+  <p class="pie__credito">© RITA® Specialty Coffee · Sitio desarrollado por <a href="https://alejomfernandez.com.ar" target="_blank" rel="noopener">Alejo Martín Fernández</a></p>
+</footer>
+
+<button class="reservar-fijo" type="button" data-kit-open="reservas" id="reservarFijo">Reservar mesa</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="js/app.js?v=1"></script>
+</body>
+</html>

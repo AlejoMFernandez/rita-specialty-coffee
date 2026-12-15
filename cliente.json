@@ -1,0 +1,2330 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "rita-specialty-coffee",
+ "nombre": "RITA",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "demoVersion": 1,
+ "whatsapp": "",
+ "instagram": "ritaspecialtycoffee",
+ "prefijoPedido": "RT",
+ "marca": {
+  "logo": "img/rita.svg",
+  "logoPanel": "img/rita-claro.svg",
+  "colores": {
+   "fondo": "#EFE8DC",
+   "superficie": "#FBF6EC",
+   "texto": "#241A14",
+   "primario": "#241A14",
+   "acento": "#7A4A2A",
+   "borde": "#DCCFBC"
+  },
+  "fuentes": {
+   "titulos": "'Outfit', system-ui, sans-serif",
+   "texto": "'Figtree', system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "recta",
+   "sombra": "suave",
+   "borde": "1px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": true,
+  "admin": true,
+  "tienda": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "08:00",
+    "20:30"
+   ]
+  ],
+  "mar": [
+   [
+    "08:00",
+    "20:30"
+   ]
+  ],
+  "mie": [
+   [
+    "08:00",
+    "20:30"
+   ]
+  ],
+  "jue": [
+   [
+    "08:00",
+    "20:30"
+   ]
+  ],
+  "vie": [
+   [
+    "08:00",
+    "20:30"
+   ]
+  ],
+  "sab": [
+   [
+    "08:00",
+    "20:30"
+   ]
+  ],
+  "dom": [
+   [
+    "08:00",
+    "20:30"
+   ]
+  ]
+ },
+ "sucursales": [
+  {
+   "id": "armenia",
+   "nombre": "Armenia",
+   "direccion": "Armenia 1595, Palermo Soho",
+   "whatsapp": "",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   },
+   "mapa": "https://maps.google.com/?q=RITA+Specialty+Coffee+Armenia+1595,+Palermo+Soho"
+  },
+  {
+   "id": "soler",
+   "nombre": "Soler",
+   "direccion": "Soler 6093, Palermo Hollywood",
+   "whatsapp": "",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   },
+   "mapa": "https://maps.google.com/?q=RITA+Specialty+Coffee+Soler+6093,+Palermo+Hollywood"
+  },
+  {
+   "id": "sinclair",
+   "nombre": "Sinclair",
+   "direccion": "Sinclair 3095, Palermo Chico",
+   "whatsapp": "",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   },
+   "mapa": "https://maps.google.com/?q=RITA+Specialty+Coffee+Sinclair+3095,+Palermo+Chico"
+  },
+  {
+   "id": "canitas",
+   "nombre": "Las Cañitas",
+   "direccion": "Gorostiaga 1776, Las Cañitas",
+   "whatsapp": "",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   },
+   "mapa": "https://maps.google.com/?q=RITA+Specialty+Coffee+Gorostiaga+1776,+Las+Cañitas"
+  },
+  {
+   "id": "amenabar",
+   "nombre": "Amenábar",
+   "direccion": "Amenábar 3361, Núñez",
+   "whatsapp": "",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   },
+   "mapa": "https://maps.google.com/?q=RITA+Specialty+Coffee+Amenábar+3361,+Núñez"
+  },
+  {
+   "id": "septiembre",
+   "nombre": "11 de Septiembre",
+   "direccion": "11 de Septiembre de 1888 4050, Núñez",
+   "whatsapp": "",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   },
+   "mapa": "https://maps.google.com/?q=RITA+Specialty+Coffee+11+de+Septiembre+de+1888+4050,+Núñez"
+  },
+  {
+   "id": "matienzo",
+   "nombre": "Matienzo",
+   "direccion": "Matienzo 2489, Colegiales",
+   "whatsapp": "",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   },
+   "mapa": "https://maps.google.com/?q=RITA+Specialty+Coffee+Matienzo+2489,+Colegiales"
+  },
+  {
+   "id": "obligado",
+   "nombre": "Vuelta de Obligado",
+   "direccion": "Vuelta de Obligado 1183, Belgrano",
+   "whatsapp": "",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   },
+   "mapa": "https://maps.google.com/?q=RITA+Specialty+Coffee+Vuelta+de+Obligado+1183,+Belgrano"
+  }
+ ],
+ "reservas": {
+  "capacidad": 30,
+  "maxPersonas": 8,
+  "anticipacionMin": 60,
+  "diasAdelante": 21,
+  "servicios": [
+   {
+    "id": "armenia",
+    "nombre": "Armenia",
+    "dias": [
+     "lun",
+     "mar",
+     "mie",
+     "jue"
+    ],
+    "tandas": [
+     {
+      "nombre": "Mañana",
+      "turnos": [
+       "08:30",
+       "09:00",
+       "09:30",
+       "10:00",
+       "10:30",
+       "11:00",
+       "11:30"
+      ]
+     },
+     {
+      "nombre": "Mediodía",
+      "turnos": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00"
+      ]
+     },
+     {
+      "nombre": "Tarde",
+      "turnos": [
+       "16:00",
+       "16:30",
+       "17:00",
+       "17:30",
+       "18:00",
+       "18:30",
+       "19:00"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "soler",
+    "nombre": "Soler",
+    "dias": [
+     "lun",
+     "mar",
+     "mie",
+     "jue"
+    ],
+    "tandas": [
+     {
+      "nombre": "Mañana",
+      "turnos": [
+       "08:30",
+       "09:00",
+       "09:30",
+       "10:00",
+       "10:30",
+       "11:00",
+       "11:30"
+      ]
+     },
+     {
+      "nombre": "Mediodía",
+      "turnos": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00"
+      ]
+     },
+     {
+      "nombre": "Tarde",
+      "turnos": [
+       "16:00",
+       "16:30",
+       "17:00",
+       "17:30",
+       "18:00",
+       "18:30",
+       "19:00"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sinclair",
+    "nombre": "Sinclair",
+    "dias": [
+     "lun",
+     "mar",
+     "mie",
+     "jue"
+    ],
+    "tandas": [
+     {
+      "nombre": "Mañana",
+      "turnos": [
+       "08:30",
+       "09:00",
+       "09:30",
+       "10:00",
+       "10:30",
+       "11:00",
+       "11:30"
+      ]
+     },
+     {
+      "nombre": "Mediodía",
+      "turnos": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00"
+      ]
+     },
+     {
+      "nombre": "Tarde",
+      "turnos": [
+       "16:00",
+       "16:30",
+       "17:00",
+       "17:30",
+       "18:00",
+       "18:30",
+       "19:00"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "canitas",
+    "nombre": "Las Cañitas",
+    "dias": [
+     "lun",
+     "mar",
+     "mie",
+     "jue"
+    ],
+    "tandas": [
+     {
+      "nombre": "Mañana",
+      "turnos": [
+       "08:30",
+       "09:00",
+       "09:30",
+       "10:00",
+       "10:30",
+       "11:00",
+       "11:30"
+      ]
+     },
+     {
+      "nombre": "Mediodía",
+      "turnos": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00"
+      ]
+     },
+     {
+      "nombre": "Tarde",
+      "turnos": [
+       "16:00",
+       "16:30",
+       "17:00",
+       "17:30",
+       "18:00",
+       "18:30",
+       "19:00"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "amenabar",
+    "nombre": "Amenábar",
+    "dias": [
+     "lun",
+     "mar",
+     "mie",
+     "jue"
+    ],
+    "tandas": [
+     {
+      "nombre": "Mañana",
+      "turnos": [
+       "08:30",
+       "09:00",
+       "09:30",
+       "10:00",
+       "10:30",
+       "11:00",
+       "11:30"
+      ]
+     },
+     {
+      "nombre": "Mediodía",
+      "turnos": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00"
+      ]
+     },
+     {
+      "nombre": "Tarde",
+      "turnos": [
+       "16:00",
+       "16:30",
+       "17:00",
+       "17:30",
+       "18:00",
+       "18:30",
+       "19:00"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "septiembre",
+    "nombre": "11 de Septiembre",
+    "dias": [
+     "lun",
+     "mar",
+     "mie",
+     "jue"
+    ],
+    "tandas": [
+     {
+      "nombre": "Mañana",
+      "turnos": [
+       "08:30",
+       "09:00",
+       "09:30",
+       "10:00",
+       "10:30",
+       "11:00",
+       "11:30"
+      ]
+     },
+     {
+      "nombre": "Mediodía",
+      "turnos": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00"
+      ]
+     },
+     {
+      "nombre": "Tarde",
+      "turnos": [
+       "16:00",
+       "16:30",
+       "17:00",
+       "17:30",
+       "18:00",
+       "18:30",
+       "19:00"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "matienzo",
+    "nombre": "Matienzo",
+    "dias": [
+     "lun",
+     "mar",
+     "mie",
+     "jue"
+    ],
+    "tandas": [
+     {
+      "nombre": "Mañana",
+      "turnos": [
+       "08:30",
+       "09:00",
+       "09:30",
+       "10:00",
+       "10:30",
+       "11:00",
+       "11:30"
+      ]
+     },
+     {
+      "nombre": "Mediodía",
+      "turnos": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00"
+      ]
+     },
+     {
+      "nombre": "Tarde",
+      "turnos": [
+       "16:00",
+       "16:30",
+       "17:00",
+       "17:30",
+       "18:00",
+       "18:30",
+       "19:00"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "obligado",
+    "nombre": "Vuelta de Obligado",
+    "dias": [
+     "lun",
+     "mar",
+     "mie",
+     "jue"
+    ],
+    "tandas": [
+     {
+      "nombre": "Mañana",
+      "turnos": [
+       "08:30",
+       "09:00",
+       "09:30",
+       "10:00",
+       "10:30",
+       "11:00",
+       "11:30"
+      ]
+     },
+     {
+      "nombre": "Mediodía",
+      "turnos": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00",
+       "14:30",
+       "15:00"
+      ]
+     },
+     {
+      "nombre": "Tarde",
+      "turnos": [
+       "16:00",
+       "16:30",
+       "17:00",
+       "17:30",
+       "18:00",
+       "18:30",
+       "19:00"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pedidos": {
+  "salidas": [
+   "mercadopago",
+   "efectivo"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "envio": 0,
+  "minimo": 0,
+  "retiroHoy": {
+   "cadaMin": 15,
+   "prepMin": 10,
+   "asap": true
+  },
+  "casillas": [
+   {
+    "id": "vaso",
+    "label": "Traigo mi vaso",
+    "sub": "10% off en el café",
+    "descuentoPct": 10,
+    "categorias": [
+     "cafe",
+     "frios"
+    ]
+   }
+  ]
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "cartaQR": {
+  "estilo": "marca",
+  "textos": {
+   "titulo": "Nuestra carta"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "desayuno",
+    "nombre": "Desayuno y merienda",
+    "orden": 1,
+    "bajada": "Todo se puede pedir con pan sin TACC (harina de arroz o de mandioca)."
+   },
+   {
+    "id": "almuerzo",
+    "nombre": "Brunch y almuerzo",
+    "orden": 2,
+    "bajada": "Los sándwiches vienen con papines andinos o mix verde con cherrys."
+   },
+   {
+    "id": "pasteleria",
+    "nombre": "Pastelería",
+    "orden": 3,
+    "bajada": "Hecha en casa, todos los días."
+   },
+   {
+    "id": "cafe",
+    "nombre": "Café",
+    "orden": 4,
+    "bajada": "Leches: entera, descremada, deslactosada; vegetales: almendras u Oatly."
+   },
+   {
+    "id": "frios",
+    "nombre": "Café frío",
+    "orden": 5
+   },
+   {
+    "id": "bebidas",
+    "nombre": "Bebidas",
+    "orden": 6
+   },
+   {
+    "id": "grano",
+    "nombre": "Café para llevar · 250 g",
+    "orden": 7,
+    "tienda": true,
+    "bajada": "Tostado por Fuego Tostadores. Elegí la molienda."
+   }
+  ],
+  "productos": [
+   {
+    "id": "combo-xl",
+    "categoria": "desayuno",
+    "nombre": "Combo XL",
+    "descripcion": "1 plato a elección + 1 café (no filtrados) + jugo de naranja o limonada. Todos los días.",
+    "precio": 28500,
+    "disponible": true,
+    "foto": "img/carta/combo-xl.webp",
+    "etiquetas": [
+     "casa"
+    ],
+    "opciones": [
+     {
+      "id": "plato",
+      "nombre": "Plato",
+      "valores": [
+       {
+        "id": "fit",
+        "nombre": "Revuelto y palta FIT"
+       },
+       {
+        "id": "revuelto",
+        "nombre": "Revuelto y palta"
+       },
+       {
+        "id": "avocado",
+        "nombre": "Avocado toast"
+       },
+       {
+        "id": "yogurt",
+        "nombre": "Yogurt casero"
+       },
+       {
+        "id": "saint",
+        "nombre": "Saint Andrew’s"
+       },
+       {
+        "id": "tostado",
+        "nombre": "Tostado RITA"
+       },
+       {
+        "id": "french",
+        "nombre": "French toast"
+       }
+      ]
+     },
+     {
+      "id": "jugo",
+      "nombre": "Para tomar",
+      "valores": [
+       {
+        "id": "naranja",
+        "nombre": "Jugo de naranja"
+       },
+       {
+        "id": "limonada",
+        "nombre": "Limonada"
+       }
+      ]
+     }
+    ],
+    "orden": 1
+   },
+   {
+    "id": "avocado-toast",
+    "categoria": "desayuno",
+    "nombre": "Avocado toast",
+    "descripcion": "Tostada de masa madre o brioche con palta pisada, mix de semillas y cherrys.",
+    "precio": null,
+    "disponible": true,
+    "foto": "img/carta/avocado-toast.webp",
+    "etiquetas": [
+     "casa"
+    ],
+    "variantes": [
+     {
+      "id": "caju",
+      "nombre": "Con cajú tostado",
+      "precio": 19500
+     },
+     {
+      "id": "huevo",
+      "nombre": "Con huevo mollet o revuelto",
+      "precio": 24000
+     },
+     {
+      "id": "salmon",
+      "nombre": "Con salmón ahumado",
+      "precio": 27000
+     }
+    ],
+    "opciones": [
+     {
+      "id": "pan",
+      "nombre": "Pan",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "El de siempre"
+       },
+       {
+        "id": "arroz",
+        "nombre": "Sin TACC · harina de arroz"
+       },
+       {
+        "id": "mandioca",
+        "nombre": "Sin TACC · harina de mandioca"
+       }
+      ]
+     }
+    ],
+    "orden": 2
+   },
+   {
+    "id": "revuelto-palta",
+    "categoria": "desayuno",
+    "nombre": "Revuelto & palta",
+    "descripcion": "Huevos de campo revueltos, palta, dip de queso crema y tostadas de masa madre.",
+    "precio": null,
+    "disponible": true,
+    "foto": "img/carta/revuelto-palta.webp",
+    "variantes": [
+     {
+      "id": "frutas",
+      "nombre": "Con frutas",
+      "precio": 25000
+     },
+     {
+      "id": "bacon",
+      "nombre": "Con bacon",
+      "precio": 25000
+     },
+     {
+      "id": "salmon",
+      "nombre": "Con salmón ahumado",
+      "precio": 28000
+     }
+    ],
+    "opciones": [
+     {
+      "id": "pan",
+      "nombre": "Pan",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "El de siempre"
+       },
+       {
+        "id": "arroz",
+        "nombre": "Sin TACC · harina de arroz"
+       },
+       {
+        "id": "mandioca",
+        "nombre": "Sin TACC · harina de mandioca"
+       }
+      ]
+     }
+    ],
+    "orden": 3
+   },
+   {
+    "id": "revuelto-fit",
+    "categoria": "desayuno",
+    "nombre": "Revuelto & palta FIT",
+    "descripcion": "Huevo revuelto, palta, tomates cherry y dip de castañas de cajú tostadas.",
+    "precio": null,
+    "disponible": true,
+    "foto": "img/carta/revuelto-fit.webp",
+    "etiquetas": [
+     "nuevo"
+    ],
+    "variantes": [
+     {
+      "id": "frutas",
+      "nombre": "Con frutas",
+      "precio": 25000
+     },
+     {
+      "id": "bacon",
+      "nombre": "Con bacon",
+      "precio": 25000
+     },
+     {
+      "id": "salmon",
+      "nombre": "Con salmón ahumado",
+      "precio": 28000
+     }
+    ],
+    "orden": 4
+   },
+   {
+    "id": "saint-andrews",
+    "categoria": "desayuno",
+    "nombre": "Saint Andrew’s",
+    "descripcion": "Croissant o brioche recién horneado con huevos revueltos, jamón natural Las Dinas, queso tybo y bacon.",
+    "precio": 23500,
+    "disponible": true,
+    "etiquetas": [
+     "nuevo"
+    ],
+    "orden": 5
+   },
+   {
+    "id": "yogurt",
+    "categoria": "desayuno",
+    "nombre": "Yogurt casero",
+    "descripcion": "Bowl de yogurt casero con granola crujiente y fruta fresca de estación.",
+    "precio": 19000,
+    "disponible": true,
+    "etiquetas": [
+     "nuevo",
+     "veggie"
+    ],
+    "orden": 6
+   },
+   {
+    "id": "french-toast",
+    "categoria": "desayuno",
+    "nombre": "French toast",
+    "descripcion": "Tostada francesa en brioche casero con frutas de estación, miel y cajú tostado.",
+    "precio": 19000,
+    "disponible": true,
+    "etiquetas": [
+     "nuevo"
+    ],
+    "orden": 7
+   },
+   {
+    "id": "tostadas-queso",
+    "categoria": "desayuno",
+    "nombre": "Tostadas con queso y mermelada",
+    "descripcion": "Brioche casero o masa madre con queso crema y mermelada de frutos rojos.",
+    "precio": 11000,
+    "disponible": true,
+    "etiquetas": [
+     "nuevo"
+    ],
+    "orden": 8
+   },
+   {
+    "id": "puro-choco",
+    "categoria": "desayuno",
+    "nombre": "Puro Choco",
+    "descripcion": "Croissant relleno con muuucha nutella, banana y frutilla fresca.",
+    "precio": 17000,
+    "disponible": true,
+    "foto": "img/carta/puro-choco.webp",
+    "orden": 9
+   },
+   {
+    "id": "brunch-club",
+    "categoria": "almuerzo",
+    "nombre": "Brunch Club",
+    "descripcion": "1 plato + 1 bebida + 1 café frío o caliente + un dulce. Todos los días.",
+    "precio": 38500,
+    "disponible": true,
+    "foto": "img/carta/brunch-club.webp",
+    "etiquetas": [
+     "nuevo",
+     "casa"
+    ],
+    "opciones": [
+     {
+      "id": "plato",
+      "nombre": "Plato",
+      "valores": [
+       {
+        "id": "salmon",
+        "nombre": "Santo Salmón"
+       },
+       {
+        "id": "pastron",
+        "nombre": "Gran Pastrón"
+       },
+       {
+        "id": "pollito",
+        "nombre": "Pollito de la casa"
+       },
+       {
+        "id": "bondiola",
+        "nombre": "Bondiola RITA"
+       },
+       {
+        "id": "azul",
+        "nombre": "Tostado Azul"
+       },
+       {
+        "id": "bowl",
+        "nombre": "Bowl RITA"
+       }
+      ]
+     },
+     {
+      "id": "bebida",
+      "nombre": "Bebida",
+      "valores": [
+       {
+        "id": "pomelada",
+        "nombre": "Pomelada Tonic"
+       },
+       {
+        "id": "peach",
+        "nombre": "Peach Candy Cream"
+       },
+       {
+        "id": "strawberry",
+        "nombre": "Iced Strawberry"
+       },
+       {
+        "id": "frutos",
+        "nombre": "Limonada de frutos rojos"
+       },
+       {
+        "id": "limonada",
+        "nombre": "Limonada RITA"
+       },
+       {
+        "id": "corona",
+        "nombre": "Cerveza Corona"
+       },
+       {
+        "id": "tinti",
+        "nombre": "Tinti (vino de verano)"
+       },
+       {
+        "id": "coca",
+        "nombre": "Coca / Coca Zero"
+       }
+      ]
+     },
+     {
+      "id": "cafe",
+      "nombre": "Café",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "dulce",
+      "nombre": "Dulce",
+      "valores": [
+       {
+        "id": "mdq",
+        "nombre": "Alfajor MDQ"
+       },
+       {
+        "id": "calentito",
+        "nombre": "Calentito de manzana"
+       },
+       {
+        "id": "carrot",
+        "nombre": "Carrot cake"
+       }
+      ]
+     }
+    ],
+    "orden": 10
+   },
+   {
+    "id": "tostado-rita",
+    "categoria": "almuerzo",
+    "nombre": "Tostado RITA",
+    "descripcion": "Jamón natural Las Dinas, queso tybo, tomate y pesto de albahaca. Con papines y dip de mostaza agridulce.",
+    "precio": null,
+    "disponible": true,
+    "foto": "img/carta/tostado-rita.webp",
+    "etiquetas": [
+     "casa"
+    ],
+    "variantes": [
+     {
+      "id": "queso",
+      "nombre": "En pan de queso",
+      "precio": 23500
+     },
+     {
+      "id": "croissant",
+      "nombre": "En croissant",
+      "precio": 18500
+     },
+     {
+      "id": "masa",
+      "nombre": "En masa madre",
+      "precio": 16500
+     }
+    ],
+    "orden": 11
+   },
+   {
+    "id": "tostadito-azul",
+    "categoria": "almuerzo",
+    "nombre": "Tostadito Azul",
+    "descripcion": "En pan brioche, con rúcula, peras caramelizadas, queso azul y un toque de aderezo balsámico.",
+    "precio": 24200,
+    "disponible": true,
+    "foto": "img/carta/tostadito-azul.webp",
+    "etiquetas": [
+     "nuevo"
+    ],
+    "orden": 12
+   },
+   {
+    "id": "gran-pastron",
+    "categoria": "almuerzo",
+    "nombre": "Gran Pastrón",
+    "descripcion": "Pastrón con pickles caseros de pepino y mostaza con miel en el mejor brioche recién horneado.",
+    "precio": 32000,
+    "disponible": true,
+    "foto": "img/carta/gran-pastron.webp",
+    "orden": 13
+   },
+   {
+    "id": "santo-salmon",
+    "categoria": "almuerzo",
+    "nombre": "Santo Salmón",
+    "descripcion": "Brioche casero o wrap con amapola, rúcula, cream cheese con eneldo, salmón ahumado, media palta y pickles de cebolla.",
+    "precio": 32500,
+    "disponible": true,
+    "etiquetas": [
+     "nuevo"
+    ],
+    "orden": 14
+   },
+   {
+    "id": "pollito",
+    "categoria": "almuerzo",
+    "nombre": "Pollito de la casa",
+    "descripcion": "Brioche o wrap con pechuga de pollo, queso tybo gratinado, tomate, palta y aderezo de mostaza con miel.",
+    "precio": 26500,
+    "disponible": true,
+    "orden": 15
+   },
+   {
+    "id": "bondiola",
+    "categoria": "almuerzo",
+    "nombre": "Bondiola RITA",
+    "descripcion": "Pan de queso casero o wrap con bondiola ahumada desmechada en salsa bbq, pickles de cebolla, queso y tomate.",
+    "precio": 27000,
+    "disponible": true,
+    "etiquetas": [
+     "nuevo"
+    ],
+    "orden": 16
+   },
+   {
+    "id": "bowl-rita",
+    "categoria": "almuerzo",
+    "nombre": "Bowl RITA",
+    "descripcion": "Quinoa, palta, pickles de cebolla, cajú, cherrys, mix verde, semillas tostadas y huevo mollet.",
+    "precio": null,
+    "disponible": true,
+    "etiquetas": [
+     "veggie"
+    ],
+    "variantes": [
+     {
+      "id": "veggie",
+      "nombre": "Veggie",
+      "precio": 20500
+     },
+     {
+      "id": "pollo",
+      "nombre": "Con pollo",
+      "precio": 24500
+     },
+     {
+      "id": "salmon",
+      "nombre": "Con salmón ahumado",
+      "precio": 27000
+     }
+    ],
+    "orden": 17
+   },
+   {
+    "id": "medialuna",
+    "categoria": "pasteleria",
+    "nombre": "Medialuna",
+    "descripcion": "Con almíbar de naranja. ¡Sale calentita!",
+    "precio": 4900,
+    "disponible": true,
+    "foto": "img/carta/medialuna.webp",
+    "orden": 18
+   },
+   {
+    "id": "pan-de-queso",
+    "categoria": "pasteleria",
+    "nombre": "Pan de queso",
+    "descripcion": "Mix de quesos semiduros. ¡Sale calentito!",
+    "precio": 8500,
+    "disponible": true,
+    "foto": "img/carta/pan-de-queso.webp",
+    "etiquetas": [
+     "sintacc"
+    ],
+    "orden": 19
+   },
+   {
+    "id": "cookie",
+    "categoria": "pasteleria",
+    "nombre": "Cookie New York",
+    "descripcion": "Red velvet y nuez.",
+    "precio": 8000,
+    "disponible": true,
+    "foto": "img/carta/cookie.webp",
+    "orden": 20
+   },
+   {
+    "id": "alfajor-pistacho",
+    "categoria": "pasteleria",
+    "nombre": "Alfajor de pistacho",
+    "descripcion": "Con mucho pistacho y chocolate blanco Callebaut.",
+    "precio": 14000,
+    "disponible": true,
+    "foto": "img/carta/alfajor-pistacho.webp",
+    "etiquetas": [
+     "casa"
+    ],
+    "orden": 21
+   },
+   {
+    "id": "alfajor-mdq",
+    "categoria": "pasteleria",
+    "nombre": "Alfajor MDQ black",
+    "descripcion": "Casero, relleno de dulce de leche y bañado en chocolate negro.",
+    "precio": 7700,
+    "disponible": true,
+    "orden": 22
+   },
+   {
+    "id": "financier",
+    "categoria": "pasteleria",
+    "nombre": "Financier",
+    "descripcion": "Pastelería francesa de almendras. Pedilo con frambuesa.",
+    "precio": 8600,
+    "disponible": true,
+    "orden": 23
+   },
+   {
+    "id": "brownie",
+    "categoria": "pasteleria",
+    "nombre": "Brownie Nutella",
+    "descripcion": "Bien húmedo, con nibs de cacao y avellanas partidas.",
+    "precio": 11500,
+    "disponible": true,
+    "foto": "img/carta/brownie.webp",
+    "orden": 24
+   },
+   {
+    "id": "calentito",
+    "categoria": "pasteleria",
+    "nombre": "Calentito de manzana",
+    "descripcion": "Bizcocho de manzana, crumble y crema batida con canela.",
+    "precio": 9000,
+    "disponible": true,
+    "orden": 25
+   },
+   {
+    "id": "carrot-cake",
+    "categoria": "pasteleria",
+    "nombre": "Carrot cake",
+    "descripcion": "Bizcocho de zanahoria, nueces, frosting y zapallo garrapiñado.",
+    "precio": 8500,
+    "disponible": true,
+    "foto": "img/carta/carrot-cake.webp",
+    "orden": 26
+   },
+   {
+    "id": "cinnamon-roll",
+    "categoria": "pasteleria",
+    "nombre": "Cinnamon roll",
+    "descripcion": "Rol de canela casero con topping de almendras.",
+    "precio": 9500,
+    "disponible": true,
+    "foto": "img/carta/cinnamon-roll.webp",
+    "etiquetas": [
+     "nuevo"
+    ],
+    "orden": 27
+   },
+   {
+    "id": "cheesecake",
+    "categoria": "pasteleria",
+    "nombre": "Cheesecake casero",
+    "descripcion": "Con base de chocolate y coulis de frutos rojos.",
+    "precio": 16000,
+    "disponible": true,
+    "foto": "img/carta/cheesecake.webp",
+    "etiquetas": [
+     "casa"
+    ],
+    "orden": 28
+   },
+   {
+    "id": "tarta-bariloche",
+    "categoria": "pasteleria",
+    "nombre": "Tarta Bariloche",
+    "descripcion": "Dulce de leche y ganache de chocolate, con almendras fileteadas.",
+    "precio": 10500,
+    "disponible": true,
+    "orden": 29
+   },
+   {
+    "id": "key-lime",
+    "categoria": "pasteleria",
+    "nombre": "Key lime pie",
+    "descripcion": "Tarta de lima con base de vainilla y chantilly. Especial de fin de semana.",
+    "precio": 15000,
+    "disponible": true,
+    "foto": "img/carta/key-lime.webp",
+    "orden": 30
+   },
+   {
+    "id": "pepa-vegana",
+    "categoria": "pasteleria",
+    "nombre": "Pepa vegana",
+    "descripcion": "Con mermelada de frambuesa casera.",
+    "precio": 5700,
+    "disponible": true,
+    "etiquetas": [
+     "vegan"
+    ],
+    "orden": 31
+   },
+   {
+    "id": "espresso",
+    "categoria": "cafe",
+    "nombre": "Espresso",
+    "descripcion": "Blend de la casa.",
+    "precio": null,
+    "disponible": true,
+    "variantes": [
+     {
+      "id": "simple",
+      "nombre": "Simple",
+      "precio": 4900
+     },
+     {
+      "id": "doble",
+      "nombre": "Doble",
+      "precio": 5300
+     }
+    ],
+    "orden": 32
+   },
+   {
+    "id": "espresso-especial",
+    "categoria": "cafe",
+    "nombre": "Espresso especial",
+    "descripcion": "Colombia Bruselas, thermal shock.",
+    "precio": 5300,
+    "disponible": true,
+    "orden": 33
+   },
+   {
+    "id": "americano",
+    "categoria": "cafe",
+    "nombre": "Americano",
+    "descripcion": "Espresso alargado con agua caliente.",
+    "precio": 5800,
+    "disponible": true,
+    "orden": 34
+   },
+   {
+    "id": "batch",
+    "categoria": "cafe",
+    "nombre": "Batch del día",
+    "descripcion": "Filtrado: Pitalito, Colombia. Bourbon rosado, lavado. Durazno, moras y caramelo.",
+    "precio": 7600,
+    "disponible": true,
+    "foto": "img/carta/batch.webp",
+    "orden": 35
+   },
+   {
+    "id": "cappuccino",
+    "categoria": "cafe",
+    "nombre": "Cappuccino",
+    "descripcion": "Espresso, leche texturizada y espuma.",
+    "precio": null,
+    "disponible": true,
+    "foto": "img/carta/cappuccino.webp",
+    "variantes": [
+     {
+      "id": "simple",
+      "nombre": "Simple",
+      "precio": 7200
+     },
+     {
+      "id": "doble",
+      "nombre": "Doble",
+      "precio": 7300
+     }
+    ],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras"
+       },
+       {
+        "id": "oatly",
+        "nombre": "Oatly de avena"
+       }
+      ]
+     }
+    ],
+    "orden": 36
+   },
+   {
+    "id": "cortado",
+    "categoria": "cafe",
+    "nombre": "Cortado",
+    "descripcion": "Espresso con un toque de leche.",
+    "precio": 6200,
+    "disponible": true,
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras"
+       },
+       {
+        "id": "oatly",
+        "nombre": "Oatly de avena"
+       }
+      ]
+     }
+    ],
+    "orden": 37
+   },
+   {
+    "id": "magic",
+    "categoria": "cafe",
+    "nombre": "Magic",
+    "descripcion": "Doble ristretto con leche texturizada.",
+    "precio": 6300,
+    "disponible": true,
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras"
+       },
+       {
+        "id": "oatly",
+        "nombre": "Oatly de avena"
+       }
+      ]
+     }
+    ],
+    "orden": 38
+   },
+   {
+    "id": "flat-white",
+    "categoria": "cafe",
+    "nombre": "Flat white",
+    "descripcion": "Doble espresso y leche texturizada fina.",
+    "precio": null,
+    "disponible": true,
+    "foto": "img/carta/flat-white.webp",
+    "variantes": [
+     {
+      "id": "simple",
+      "nombre": "Simple",
+      "precio": 7600
+     },
+     {
+      "id": "doble",
+      "nombre": "Doble",
+      "precio": 7800
+     }
+    ],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras"
+       },
+       {
+        "id": "oatly",
+        "nombre": "Oatly de avena"
+       }
+      ]
+     }
+    ],
+    "orden": 39
+   },
+   {
+    "id": "latte",
+    "categoria": "cafe",
+    "nombre": "Latte",
+    "descripcion": "Espresso con mucha leche texturizada.",
+    "precio": 7400,
+    "disponible": true,
+    "foto": "img/carta/latte.webp",
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras"
+       },
+       {
+        "id": "oatly",
+        "nombre": "Oatly de avena"
+       }
+      ]
+     }
+    ],
+    "orden": 40
+   },
+   {
+    "id": "caramel-latte",
+    "categoria": "cafe",
+    "nombre": "Caramel latte",
+    "descripcion": "Latte con almíbar de caramelo.",
+    "precio": 8600,
+    "disponible": true,
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras"
+       },
+       {
+        "id": "oatly",
+        "nombre": "Oatly de avena"
+       }
+      ]
+     }
+    ],
+    "orden": 41
+   },
+   {
+    "id": "kinder-mocca",
+    "categoria": "cafe",
+    "nombre": "Kinder mocca",
+    "descripcion": "Espresso, chocolate y leche.",
+    "precio": null,
+    "disponible": true,
+    "variantes": [
+     {
+      "id": "simple",
+      "nombre": "Simple",
+      "precio": 8300
+     },
+     {
+      "id": "doble",
+      "nombre": "Doble",
+      "precio": 8800
+     }
+    ],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras"
+       },
+       {
+        "id": "oatly",
+        "nombre": "Oatly de avena"
+       }
+      ]
+     }
+    ],
+    "orden": 42
+   },
+   {
+    "id": "iced-americano",
+    "categoria": "frios",
+    "nombre": "Iced americano",
+    "descripcion": "Espresso, agua fría y hielo.",
+    "precio": 6700,
+    "disponible": true,
+    "orden": 43
+   },
+   {
+    "id": "iced-latte",
+    "categoria": "frios",
+    "nombre": "Iced latte",
+    "descripcion": "Espresso, leche fría y hielo.",
+    "precio": 7600,
+    "disponible": true,
+    "orden": 44
+   },
+   {
+    "id": "iced-flat-white",
+    "categoria": "frios",
+    "nombre": "Iced flat white",
+    "descripcion": "Doble espresso, leche fría y hielo.",
+    "precio": 7700,
+    "disponible": true,
+    "orden": 45
+   },
+   {
+    "id": "iced-caramel",
+    "categoria": "frios",
+    "nombre": "Iced caramel latte",
+    "descripcion": "Con almíbar de caramelo.",
+    "precio": 8600,
+    "disponible": true,
+    "orden": 46
+   },
+   {
+    "id": "espresso-tonic",
+    "categoria": "frios",
+    "nombre": "Espresso tonic",
+    "descripcion": "Espresso sobre agua tónica y hielo.",
+    "precio": 9800,
+    "disponible": true,
+    "orden": 47
+   },
+   {
+    "id": "cold-brew",
+    "categoria": "frios",
+    "nombre": "Cold brew",
+    "descripcion": "Extracción en frío, 18 horas.",
+    "precio": 8000,
+    "disponible": true,
+    "orden": 48
+   },
+   {
+    "id": "limonada-rita",
+    "categoria": "bebidas",
+    "nombre": "Limonada RITA",
+    "descripcion": "Limón, pomelo, almíbar de jengibre y soda.",
+    "precio": 9500,
+    "disponible": true,
+    "orden": 49
+   },
+   {
+    "id": "limonada-frutos",
+    "categoria": "bebidas",
+    "nombre": "Limonada de frutos rojos",
+    "descripcion": "Naranja, limón, almíbar de frutos rojos y soda.",
+    "precio": 9500,
+    "disponible": true,
+    "orden": 50
+   },
+   {
+    "id": "caramel-frio",
+    "categoria": "bebidas",
+    "nombre": "Caramel",
+    "descripcion": "Bebida fría con espresso, almíbar de caramelo y Oatly.",
+    "precio": 10300,
+    "disponible": true,
+    "orden": 51
+   },
+   {
+    "id": "peach-candy",
+    "categoria": "bebidas",
+    "nombre": "Peach Candy Cream",
+    "descripcion": "Durazno, caramelo, leche texturizada, crema batida y cacao.",
+    "precio": 9800,
+    "disponible": true,
+    "orden": 52
+   },
+   {
+    "id": "pomelada",
+    "categoria": "bebidas",
+    "nombre": "Pomelada Tonic",
+    "descripcion": "Pomelo, infusión fría de hibiscus y tónica.",
+    "precio": 9800,
+    "disponible": true,
+    "orden": 53
+   },
+   {
+    "id": "iced-strawberry",
+    "categoria": "bebidas",
+    "nombre": "Iced Strawberry",
+    "descripcion": "Coulis de frutos rojos, almíbar de frutilla y leche. Estilo licuado.",
+    "precio": 9800,
+    "disponible": true,
+    "orden": 54
+   },
+   {
+    "id": "te",
+    "categoria": "bebidas",
+    "nombre": "Té verde o negro",
+    "descripcion": "Hebras de Oberá, Misiones.",
+    "precio": 8300,
+    "disponible": true,
+    "orden": 55
+   },
+   {
+    "id": "jugo-naranja",
+    "categoria": "bebidas",
+    "nombre": "Jugo de naranja",
+    "descripcion": "Exprimido en el momento.",
+    "precio": 7900,
+    "disponible": true,
+    "orden": 56
+   },
+   {
+    "id": "coca",
+    "categoria": "bebidas",
+    "nombre": "Coca-Cola / Coca Zero",
+    "descripcion": "Lata.",
+    "precio": 7900,
+    "disponible": true,
+    "orden": 57
+   },
+   {
+    "id": "pedro-el-rojo",
+    "categoria": "bebidas",
+    "nombre": "Pedro el Rojo",
+    "descripcion": "Vino blanco o tinto de verano.",
+    "precio": 9300,
+    "disponible": true,
+    "orden": 58
+   },
+   {
+    "id": "gin-tonic",
+    "categoria": "bebidas",
+    "nombre": "Gin tonic",
+    "descripcion": "En lata.",
+    "precio": 9000,
+    "disponible": true,
+    "orden": 59
+   },
+   {
+    "id": "corona",
+    "categoria": "bebidas",
+    "nombre": "Cerveza Corona",
+    "descripcion": "Porrón.",
+    "precio": 9900,
+    "disponible": true,
+    "orden": 60
+   },
+   {
+    "id": "pitalito",
+    "categoria": "grano",
+    "nombre": "Colombia · Pitalito, Huila",
+    "descripcion": "Mora, durazno y caramelo. Bourbon rosado, 1650 m, lavado. Ideal para filtrados.",
+    "precio": 45500,
+    "disponible": true,
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "espresso",
+        "nombre": "Para espresso"
+       },
+       {
+        "id": "filtro",
+        "nombre": "Para filtro"
+       },
+       {
+        "id": "moka",
+        "nombre": "Para moka"
+       }
+      ]
+     }
+    ],
+    "orden": 61
+   },
+   {
+    "id": "san-antonio",
+    "categoria": "grano",
+    "nombre": "Colombia · San Antonio",
+    "descripcion": "Caramelo, chocolate y cáscara de naranja. Caturra, 1800 m, lavado. Ideal para espresso y con leche.",
+    "precio": 35900,
+    "disponible": true,
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "espresso",
+        "nombre": "Para espresso"
+       },
+       {
+        "id": "filtro",
+        "nombre": "Para filtro"
+       },
+       {
+        "id": "moka",
+        "nombre": "Para moka"
+       }
+      ]
+     }
+    ],
+    "orden": 62
+   },
+   {
+    "id": "pariamarca",
+    "categoria": "grano",
+    "nombre": "Perú · Pariamarca",
+    "descripcion": "Avellana, nibs de cacao, té negro y limón dulce. Bourbon, 2115 m, lavado.",
+    "precio": 37000,
+    "disponible": true,
+    "etiquetas": [
+     "nuevo"
+    ],
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "espresso",
+        "nombre": "Para espresso"
+       },
+       {
+        "id": "filtro",
+        "nombre": "Para filtro"
+       },
+       {
+        "id": "moka",
+        "nombre": "Para moka"
+       }
+      ]
+     }
+    ],
+    "orden": 63
+   },
+   {
+    "id": "cantarranas",
+    "categoria": "grano",
+    "nombre": "Honduras · Cantarranas",
+    "descripcion": "Miel, lima, cremoso. Lempira e IHCAFE 90, 1400 m, lavado. Ideal para espresso y moka.",
+    "precio": 35900,
+    "disponible": true,
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "espresso",
+        "nombre": "Para espresso"
+       },
+       {
+        "id": "filtro",
+        "nombre": "Para filtro"
+       },
+       {
+        "id": "moka",
+        "nombre": "Para moka"
+       }
+      ]
+     }
+    ],
+    "orden": 64
+   },
+   {
+    "id": "bruselas",
+    "categoria": "grano",
+    "nombre": "Colombia · Bruselas, Huila",
+    "descripcion": "Frutilla, vino rosado y crema. Cenicafé, Caturra y Castillo, 1700-1900 m, natural.",
+    "precio": 37000,
+    "disponible": true,
+    "etiquetas": [
+     "nuevo"
+    ],
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "espresso",
+        "nombre": "Para espresso"
+       },
+       {
+        "id": "filtro",
+        "nombre": "Para filtro"
+       },
+       {
+        "id": "moka",
+        "nombre": "Para moka"
+       }
+      ]
+     }
+    ],
+    "orden": 65
+   },
+   {
+    "id": "kirinyaga",
+    "categoria": "grano",
+    "nombre": "Kenia · Kirinyaga",
+    "descripcion": "Cítricos, miel y té negro. SL28, SL34 y Batian, 1630 m, lavado. Ideal para filtrados.",
+    "precio": 45000,
+    "disponible": true,
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "espresso",
+        "nombre": "Para espresso"
+       },
+       {
+        "id": "filtro",
+        "nombre": "Para filtro"
+       },
+       {
+        "id": "moka",
+        "nombre": "Para moka"
+       }
+      ]
+     }
+    ],
+    "orden": 66
+   }
+  ]
+ },
+ "textos": {
+  "tuPedido": "Tu RITA",
+  "verPedido": "Ver tu RITA",
+  "carritoVacio": "Todavía no sumaste nada.",
+  "carritoVacioSub": "Elegí algo de la carta o poné un café en tolva.",
+  "pedidoListo": "¡Listo! Te esperamos sin apuro.",
+  "enviarPedido": "Pedir para retirar",
+  "seguir": "Seguir mirando",
+  "sedeRetiro": "¿En qué RITA lo retirás?",
+  "servicio": "Tienda"
+ }
+}
