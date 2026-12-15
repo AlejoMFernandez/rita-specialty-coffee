@@ -9,14 +9,14 @@
 <meta property="og:site_name" content="RITA® Specialty Coffee">
 <meta property="og:title" content="RITA® Specialty Coffee · Carta, pedidos y reservas">
 <meta property="og:description" content="8 tiendas en Buenos Aires. Pedí para retirar, reservá tu mesa y llevate tu café de origen.">
-<meta property="og:url" content="https://rita-specialty-coffee.vercel.app/">
-<meta property="og:image" content="https://rita-specialty-coffee.vercel.app/img/og.jpg?v=1">
+<meta property="og:url" content="https://ritaspecialtycoffee.vercel.app/">
+<meta property="og:image" content="https://ritaspecialtycoffee.vercel.app/img/og.jpg?v=1">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:alt" content="La pared de listones de RITA con el cartel y la frase Se vuelve">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://rita-specialty-coffee.vercel.app/img/og.jpg?v=1">
+<meta name="twitter:image" content="https://ritaspecialtycoffee.vercel.app/img/og.jpg?v=1">
 <meta name="theme-color" content="#EFE8DC">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <script>
@@ -28,7 +28,7 @@
 <link rel="preload" href="img/f/001-s.webp" as="image" fetchpriority="high">
 <link rel="stylesheet" href="css/fuentes.css?v=1">
 <link rel="stylesheet" href="kit/kit.css?v=1">
-<link rel="stylesheet" href="css/rita.css?v=1">
+<link rel="stylesheet" href="css/rita.css?v=4">
 </head>
 <body>
 
@@ -39,7 +39,7 @@
 
 <header class="top" id="top">
   <a class="top__logo" href="#inicio" aria-label="RITA® Specialty Coffee, inicio"><span class="caja-luz caja-luz--mini"><span class="wm"></span></span></a>
-  <button class="top__menu" type="button" id="btnMenu" aria-expanded="false" aria-controls="menu"><span class="top__menu-ico" aria-hidden="true"></span><em>Menú</em></button>
+  <div class="top__acc"><button class="reservar-fijo" type="button" data-kit-open="reservas" id="reservarFijo">Reservar</button><button class="top__menu" type="button" id="btnMenu" aria-expanded="false" aria-controls="menu"><span class="top__menu-ico" aria-hidden="true"></span><em>Menú</em></button></div>
 </header>
 
 <nav class="indice" aria-label="Secciones">
@@ -151,7 +151,7 @@
               <div><dt><label for="fMol">Molienda</label></dt><dd><select id="fMol"><option value="grano">En grano</option><option value="espresso">Para espresso</option><option value="filtro">Para filtro</option><option value="moka">Para moka</option></select></dd></div>
             </dl>
             <div class="ficha__pie">
-              <p class="ficha__precio"><small>bolsa de 250 g</small> <b id="fPrecio">$45.500</b></p>
+              <p class="ficha__precio"><small>250 g</small> <b id="fPrecio">$45.500</b></p>
               <button class="btn btn--chico" type="button" id="fSumar"><span>Sumar</span></button>
             </div>
           </div>
@@ -209,7 +209,7 @@
     <div class="persiana rv" id="persiana"></div>
     <ul class="premios rv">
       <li><b>South America’s 100 Best Coffee Shops</b><span>entre las mejores cafeterías de Sudamérica</span></li>
-      <li><b>Premios Cucinare 2025</b><span>ganador</span></li>
+      <li><b>Premios Cucinare 2025</b><span>ganador en su categoría</span></li>
       <li><b>4,8 en Google</b><span>más de 55.000 reseñas en las 8 tiendas</span></li>
     </ul>
   </section>
@@ -256,9 +256,8 @@
   <p class="pie__credito">© RITA® Specialty Coffee · Sitio desarrollado por <a href="https://alejomfernandez.com.ar" target="_blank" rel="noopener">Alejo Martín Fernández</a></p>
 </footer>
 
-<button class="reservar-fijo" type="button" data-kit-open="reservas" id="reservarFijo">Reservar mesa</button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script type="module" src="js/app.js?v=1"></script>
+<script type="module" src="js/app.js?v=2"></script>
 </body>
 </html>

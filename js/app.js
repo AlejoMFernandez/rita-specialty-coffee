@@ -28,7 +28,7 @@ function arrastre(fila) {
 const F = (id, ancho) => `img/f/${id}${ancho === 's' ? '-s' : ''}.webp`;
 const imgF = (id, alt, lazy) => `<img src="${F(id, 's')}" srcset="${F(id, 's')} 560w, ${F(id)} 1080w" sizes="(min-width:900px) 22vw, 100vw" alt="${esc(alt)}" width="1080" height="1350" decoding="async"${lazy ? ' loading="lazy"' : ''}>`;
 const SERIES = [
-  [['001', 'Avocado toast con huevo mollet'], ['122', 'Café con leche y pan de masa madre'], ['145', 'Latte art en una taza RITA'], ['213', 'Cookies New York apiladas']],
+  [['001', 'Avocado toast con huevo mollet'], ['122', 'Café con leche y pan de masa madre'], ['003', 'Latte art servido en la barra'], ['213', 'Cookies New York apiladas']],
   [['038', 'Medialunas recién horneadas'], ['065', 'Tostado RITA con papines'], ['197', 'Key lime pie con chantilly'], ['150', 'Revuelto con frutas y tostadas']],
   [['224', 'Tienda RITA con mesas en la vereda'], ['126', 'Tarta de chocolate y pistacho'], ['180', 'Flat white'], ['116', 'Gran Pastrón']],
   [['062', 'Medialunas en la barra'], ['202', 'Carrot cake'], ['243', 'Cheesecake con frutos rojos'], ['108', 'Alfajor de pistacho']],
@@ -267,7 +267,7 @@ const ICO = {
   cafe: '<path d="M10 18h24v8a12 12 0 0 1-24 0v-8Z"/><path d="M34 21h3a5 5 0 0 1 0 10h-4"/><path d="M8 42h30"/>',
   dulce: '<circle cx="24" cy="24" r="14"/><path d="M14 24h20M24 14v20"/>',
 };
-const FOTO_BC = { 'plato:pastron': '116', 'plato:azul': '017', 'plato:bowl': null, 'cafe:caliente': '145', 'dulce:carrot': '202', 'bebida:limonada': null };
+const FOTO_BC = { 'plato:pastron': '116', 'plato:azul': '017', 'cafe:caliente': '145', 'dulce:carrot': '202' };
 const PASOS = [
   { id: 'plato', k: 'Plato', preg: 'Elegí tu plato' },
   { id: 'bebida', k: 'Bebida', preg: '¿Qué tomás?' },
@@ -288,7 +288,7 @@ function pintarBC() {
   $('#bcTablero').innerHTML = PASOS.map(p => {
     const v = bc.sel[p.id]; const nombre = v ? (opcionesBC(p.id).find(o => o[0] === v) || [])[1] : '';
     const foto = v ? FOTO_BC[p.id + ':' + v] : null;
-    return `<div class="slot ${v ? 'lleno' : ''}" data-slot="${p.id}">${foto ? `<img class="slot__img" src="${F(foto, 's')}" alt="" width="560" height="700" loading="lazy">` : ''}
+    return `<div class="slot ${v ? 'lleno' : ''} ${foto ? 'con-foto' : ''}" data-slot="${p.id}">${foto ? `<img class="slot__img" src="${F(foto, 's')}" alt="" width="560" height="700" loading="lazy">` : ''}
       <svg class="slot__ico" viewBox="0 0 48 48" aria-hidden="true">${ICO[p.id]}</svg>
       <span class="slot__k">${p.k}</span><span class="slot__v">${v ? esc(nombre) : '—'}</span></div>`;
   }).join('');
